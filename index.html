@@ -9,7 +9,16 @@
     var _hmt = _hmt || [];
     (function() {
       var hm = document.createElement("script");
-      hm.src = "https://hm.baidu.com/hm.js?46a294a641e8d293c24b1eeda08bbbe8";
+      hm.src = "<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?46a294a641e8d293c24b1eeda08bbbe8";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+";
       var s = document.getElementsByTagName("script")[0]; 
       s.parentNode.insertBefore(hm, s);
     })();
@@ -26,4 +35,5 @@
     页面加载中，请稍候...
 </body>
 </html>
+
 
